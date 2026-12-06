@@ -33,3 +33,8 @@ One idea that became clearer to me during this week was how functions make Pytho
 - Week 10: GeoPandas. Loaded, checked, joined and mapped my Abeokuta_bdry.gpkg in code.
 - Week 11: Projected all spatial layers to EPSG:32631 (WGS 84 / UTM Zone 31N) for accurate area and distance measurements.
 - Week 13: Batch processing. my_batch.py processes points for every file in a folder and logs each run.
+- Week 14: Pipeline. One command builds health facility count, nearest facility distance, population statistics and facility density for Ogbomoso.
+
+- ### Month 3 reflection
+
+This month, I developed a better understanding of how Python and GeoPandas can be used to automate geospatial workflows, particularly coordinate reference systems, spatial joins and spatial analysis. The idea that finally clicked for me was how spatial operations connect different geographic datasets to answer real-world questions. I am still working on understanding raster analysis and how to interpret population values correctly. My Week 14 pipeline is designed to show how health facility distribution, accessibility and population patterns relate across Ogbomoso.
