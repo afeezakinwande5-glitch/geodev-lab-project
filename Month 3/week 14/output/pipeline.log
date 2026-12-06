@@ -1,1 +1,16 @@
-
+2026-12-06 16:03:42,581 - INFO - WEEK 14 PIPELINE STARTED
+2026-12-06 16:03:42,582 - INFO - STAGE 1: Loading datasets.
+2026-12-06 16:03:43,916 - INFO - Boundary polygons: 1
+2026-12-06 16:03:43,917 - INFO - Valid facility coordinates: 35774
+2026-12-06 16:03:43,917 - INFO - STAGE 2: Preparing datasets.
+2026-12-06 16:03:44,083 - INFO - Facilities within study area: 142
+2026-12-06 16:03:44,083 - INFO - STAGE 3: Performing spatial analysis.
+2026-12-06 16:03:44,595 - INFO - STAGE 4: Checking analysis results.
+2026-12-06 16:03:44,595 - INFO - Running data quality checks.
+2026-12-06 16:03:44,598 - INFO - Quality checks completed.
+2026-12-06 16:03:44,598 - INFO - STAGE 5: Exporting outputs.
+2026-12-06 16:03:44,820 - INFO - Created 1 records
+2026-12-06 16:03:49,647 - INFO - GeoPackage: C:\Users\USER\Desktop\Geodev_Project\geoclean\month-03\week-14\outputs\ogbomoso_analysis.gpkg
+2026-12-06 16:03:49,648 - INFO - CSV: C:\Users\USER\Desktop\Geodev_Project\geoclean\month-03\week-14\outputs\ogbomoso_analysis.csv
+2026-12-06 16:03:49,648 - INFO - Map: C:\Users\USER\Desktop\Geodev_Project\geoclean\month-03\week-14\outputs\population_map.png
+2026-12-06 16:03:49,648 - INFO - WEEK 14 PIPELINE COMPLETED SUCCESSFULLY
